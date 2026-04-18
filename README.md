@@ -62,3 +62,4 @@ Convert or train directly: `python -m src.train --data data/raw/scraped.jsonl` o
 | [src/predict.py](src/predict.py) | CLI inference + optional top features |
 | [src/german_stopwords.py](src/german_stopwords.py) | German stop list for TF-IDF |
 | [src/scrape/template.py](src/scrape/template.py) | Example scraper with delay + provenance |
+# TF-IDF-Text-Classification-German
